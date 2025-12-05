@@ -32,7 +32,7 @@ the system:
 
 ---
 
-# 🏗️ **System Architecture**
+# **System Architecture**
 
 ### High-Level Architecture Diagram
 
